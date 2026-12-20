@@ -1,1 +1,4 @@
 .github/instructions/wmt-copilot.instructions.md
+
+# Browser extension build output
+apps/domark-extension/dist/

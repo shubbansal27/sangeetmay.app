@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "domark",
+  "short_name": "domark",
+  "version": "0.1.0",
+  "description": "Your domark projects (map, scratchpad and resources) in the browser side panel.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Open domark",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "sidePanel",
+    "identity"
+  ],
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtvPylJNdepRxJ9erNYnKOdKyxx/6UA+/gwDa/NGSeHPeR3NVYDl1AvbXzurpF6b3dO1yMXCLTpu2H+4PweVtjBBtMYECtWsr3L3xpTHGNj448VnYxw2SjkgulO/XFw0tVm0cKcOKol29Qlq0BafGY9xpsVhhE9xj12340C5hTrfJPBYw4myhFjCK5PKrJXRSzpg95oRz+dzfkA1mGIrpanwIIZqXkU3vsyhsxnoT4Qx/p71Q3D3lwM3m2jUHSAltLFBQ8y0a9MXSp1obvRtczUdo9ziY+YAjtmMAV9YK/iSqwThEbGUD10MyM8Y1ldcqasyu0wshSWsOrqdsLPok0QIDAQAB"
+}
